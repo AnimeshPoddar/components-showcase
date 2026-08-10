@@ -12,4 +12,8 @@ type HeroProps = {
   description?: string;
   primaryAction?: HeroAction;
   secondaryAction?: HeroAction;
+  image?: {
+    src: string;
+    alt: string;
+  };
 };

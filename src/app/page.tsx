@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <>
       <Hero
-        variant="centered"
+        variant="split"
         eyebrow="Modern UI"
         title="Build beautiful interfaces faster"
         description="A collection of reusable UI blocks built with React and Tailwind CSS."
