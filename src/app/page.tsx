@@ -5,7 +5,8 @@ export default function Home() {
   return (
     <>
       <Hero
-        variant="split"
+        image={{ src: "/images/img1.jpg", alt: "" }}
+        variant="image"
         eyebrow="Modern UI"
         title="Build beautiful interfaces faster"
         description="A collection of reusable UI blocks built with React and Tailwind CSS."
